@@ -8,6 +8,9 @@ jobs:
     build-and-deploy:
         runs-on: ubuntu-latest
         environment: Actions
+        permissions:
+            contents: read
+            id-token: write
         steps:
             - name: Checkout Repository
               uses: actions/checkout@v4.1.2
@@ -47,6 +50,3 @@ jobs:
 
             - name: Publish package
               run: pnpm publish --no-git-checks
-              env:
-                  NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-                  pnpm_config__auth: '{"https://registry.npmjs.org":{"@":{"authToken":"${NPM_TOKEN}"}}}'
