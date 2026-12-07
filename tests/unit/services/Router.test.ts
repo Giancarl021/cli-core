@@ -25,6 +25,10 @@ function options(
 }
 
 describe('[UNIT] services/Router', () => {
+    afterEach(() => {
+        process.exitCode = 0;
+    });
+
     test('Empty execution parameters', () => {
         const router = Router(options());
 

@@ -21,41 +21,33 @@
     },
     "dependencies": {
         "@giancarl021/type-inference": "^1.0.1",
-        "chalk": "^5.6.2",
+        "chalk": "^6.0.1",
         "fill-object": "^0.1.4",
         "json-colorizer": "^3.0.1",
-        "regex-escape": "^3.4.11"
+        "regex-escape": "^4.0.1"
     },
     "devDependencies": {
-        "@babel/core": "^7.28.4",
-        "@babel/plugin-transform-modules-commonjs": "^7.27.1",
-        "@jest/globals": "^30.1.2",
-        "@rollup/plugin-typescript": "^12.1.4",
-        "@types/node": "^24.3.1",
-        "babel-jest": "^30.1.2",
-        "cross-env": "^10.0.0",
+        "@babel/core": "^7.29.17",
+        "@babel/plugin-transform-modules-commonjs": "^7.29.17",
+        "@jest/globals": "^30.5.2",
+        "@rollup/plugin-typescript": "^12.3.1",
+        "@types/node": "^26.6.11",
+        "babel-jest": "^30.5.2",
+        "cross-env": "^10.1.0",
         "husky": "^9.1.7",
-        "jest": "^30.1.3",
-        "prettier": "^3.6.2",
-        "rollup": "^4.50.1",
-        "rollup-plugin-delete": "^3.0.1",
-        "rollup-plugin-node-externals": "^8.1.1",
-        "ts-jest": "^29.4.1",
+        "jest": "^30.5.2",
+        "prettier": "^3.10.2",
+        "rollup": "^4.70.0",
+        "rollup-plugin-delete": "^3.0.2",
+        "rollup-plugin-node-externals": "^9.0.3",
+        "ts-jest": "^29.4.15",
         "ts-node": "^10.9.2",
-        "tslib": "^2.8.1",
-        "typescript": "^5.9.2"
-    },
-    "resolutions": {
-        "braces": "^3.0.3",
-        "micromatch": "^4.0.8",
-        "glob": "^9.0.0",
-        "rimraf": "^6.0.1",
-        "brace-expansion@1.1.11": "npm:brace-expansion@1.1.12",
-        "brace-expansion@2.0.1": "npm:brace-expansion@2.0.2"
+        "tslib": "^2.9.1",
+        "typescript": "^5.9.3"
     },
     "keywords": [
         "cli",
         "terminal"
     ],
-    "packageManager": "pnpm@10.15.1+sha512.34e538c329b5553014ca8e8f4535997f96180a1d0f614339357449935350d924e22f8614682191264ec33d1462ac21561aff97f6bb18065351c162c7e8f6de67"
+    "packageManager": "pnpm@12.26.0"
 }
