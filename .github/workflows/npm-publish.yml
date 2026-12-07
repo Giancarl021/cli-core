@@ -35,14 +35,7 @@ jobs:
               with:
                   node-version: 22
                   cache: 'pnpm'
-
-            - name: Set publishing config
-              shell: bash
-              run: |
-                  pnpm config set "registry" "https://registry.npmjs.org/"
-                  pnpm config set "//registry.npmjs.org/:_authToken" "$NODE_AUTH_TOKEN"
-              env:
-                  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+                  registry-url: 'https://registry.npmjs.org'
 
             - name: Install dependencies
               run: pnpm install --frozen-lockfile
@@ -55,3 +48,5 @@ jobs:
 
             - name: Publish package
               run: pnpm publish --no-git-checks
+              env:
+                  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
