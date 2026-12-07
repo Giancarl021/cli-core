@@ -244,8 +244,8 @@ importers:
         specifier: ^3.0.2
         version: 3.0.2(rollup@4.70.0)
       rollup-plugin-node-externals:
-        specifier: ^9.0.3
-        version: 9.0.3(rollup@4.70.0)
+        specifier: ^8.1.1
+        version: 8.1.2(rollup@4.70.0)
       ts-jest:
         specifier: ^29.4.15
         version: 29.4.15(@babel/core@7.29.17(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3)
@@ -1766,17 +1766,11 @@ packages:
     peerDependencies:
       rollup: '*'
 
-  rollup-plugin-node-externals@9.0.3:
-    resolution: {integrity: sha512-El0PkbfdCmusJV+CfSDMxkWoG47rA4o4Wt43kslHK/F79YtWH/jc3H/AEZSZj2e7DuDvn4qHwMzbxJOUuhsGlA==}
-    engines: {node: '>= 24'}
+  rollup-plugin-node-externals@8.1.2:
+    resolution: {integrity: sha512-EuB6/lolkMLK16gvibUjikERq5fCRVIGwD2xue/CrM8D0pz5GXD2V6N8IrgxegwbcUoKkUFI8VYCEEv8MMvgpA==}
+    engines: {node: '>= 21 || ^20.6.0 || ^18.19.0'}
     peerDependencies:
       rollup: ^4.0.0
-      vite: '>=5.0.0'
-    peerDependenciesMeta:
-      rollup:
-        optional: true
-      vite:
-        optional: true
 
   rollup@4.70.0:
     resolution: {integrity: sha512-V1dVvJBzbdrXiSRLPhOYBEXsLRDFrRODkNsQSc7cK87XOAMStuDJySBaVmETdmzCHXvKaQ+8PeZ8fJ+bF3S4iw==}
@@ -3597,8 +3591,8 @@ snapshots:
       del: 8.0.1
       rollup: 4.70.0
 
-  rollup-plugin-node-externals@9.0.3(rollup@4.70.0):
-    optionalDependencies:
+  rollup-plugin-node-externals@8.1.2(rollup@4.70.0):
+    dependencies:
       rollup: 4.70.0
 
   rollup@4.70.0:
